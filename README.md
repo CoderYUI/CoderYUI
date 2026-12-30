@@ -2,8 +2,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3c72,100:2a5298&height=180&section=header&text=Bhaskar%20Ojha&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20%7C%20Java%20%2F%20Spring%20Boot%20%2F%20PostgreSQL&descAlignY=58&descSize=18" width="100%"/>
 
-<a href="https://itsbhaskarojha.online">
-  <img src="https://img.shields.io/badge/Portfolio-itsbhaskarojha.online-0a0a0a?style=for-the-badge&logo=vercel&logoColor=white" />
+<a href="https://itsbhaskar.online">
+  <img src="https://img.shields.io/badge/Portfolio-itsbhaskar.online-0a0a0a?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/itsbhaskarojha/">
   <img src="https://img.shields.io/badge/LinkedIn-itsbhaskarojha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
